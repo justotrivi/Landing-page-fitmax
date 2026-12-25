@@ -131,7 +131,7 @@ h3 { font-size: 0.875rem; font-weight: 700; color: var(--marca-tinta); margin: 1
 .contador button { width: 2.875rem; height: 2.875rem; border: 1px solid var(--marca-tinta); border-radius: 2px; font-size: 1.375rem; }
 .contador button:disabled { opacity: 0.35; }
 .contador output { min-width: 2.5rem; text-align: center; font-family: var(--display); font-size: 1.5rem; }
-.rango { color: var(--gris); font-size: 0.875rem; margin: -0.5rem 0 1rem; }
+.rango-personas { color: var(--gris); font-size: 0.875rem; margin: -0.5rem 0 1rem; }
 .campo { display: block; }
 .campo span { display: block; font-weight: 700; margin-bottom: 0.25rem; }
 .campo input { width: 100%; min-height: 3rem; padding: 0.5rem 0.75rem; border: 1px solid var(--marca-tinta); border-radius: 2px; background: #ffffff; }

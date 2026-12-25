@@ -281,6 +281,19 @@ async function seccion(nombre, fn) {
     await context.close();
   });
 
+  await seccion("hotel rango alineado", async () => {
+    const { page, context } = await abrir(browser, "hotel");
+    await page.getByText("Suite Niebla").first().click();
+    await page.locator("#paso-fecha").getByRole("button", { name: /siguiente/i }).click();
+    const dia = (n) => page.locator(".dia", { hasText: new RegExp(`^${n}$`) }).first();
+    await dia(12).click();
+    await dia(15).click();
+    const [a, b] = [await dia(12).boundingBox(), await dia(13).boundingBox()];
+    check(await dia(13).evaluate((e) => e.classList.contains("rango")), "13 está dentro del rango");
+    check(a.y === b.y && a.height === b.height, "los días del rango quedan alineados", JSON.stringify([a, b]));
+    await context.close();
+  });
+
   await seccion("404 y og:image", async () => {
     const page = await browser.newPage();
     check((await page.goto(`${BASE}/demo/no-existe`)).status() === 404, "slug inexistente = 404");

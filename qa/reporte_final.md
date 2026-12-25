@@ -12,7 +12,7 @@ repositorio. Las demos se pueden mostrar; **antes de enviarlas hay que cambiar e
 | --- | --- |
 | `npm ci` limpio, `npm run typecheck`, `npm run build` | sin errores; 0 vulnerabilidades; sin `any` ni `@ts-ignore` en la app |
 | `npm test` (`qa/unidad.test.ts`) | 24 de 24 |
-| `node qa/e2e.cjs` (Chromium, sobre `npm start`) | 248 de 248 |
+| `node qa/e2e.cjs` (Chromium, sobre `npm start`) | 250 de 250 |
 | Rutas | 3 demos y sus imágenes `og:image` correctas; ruta inexistente = 404 |
 | WhatsApp, todos los servicios de las 3 demos (clic interceptado) | número, tildes, `& # + %`, emoji, saltos de línea y fechas correctos; igual con el navegador en Bogotá, Tokio y Honolulu |
 | Reglas de reserva | días cerrados, horas pasadas o vencidas, horarios por servicio, duración, medianoche con fecha real, salida después de llegada, límites de personas, cambio de servicio que limpia fecha u hora |
@@ -32,6 +32,7 @@ repositorio. Las demos se pueden mostrar; **antes de enviarlas hay que cambiar e
 | El mensaje de hotel repetía "Habitación: Habitación…" | Arquitecto |
 | Un doble toque abría dos conversaciones | Arquitecto |
 | Texto gris poco legible con colores de marca claros | Arquitecto |
+| Días del rango de noches desalineados en el calendario (lo detectó el líder tras la auditoría) | Líder |
 | Desayuno y caminata ofrecidos a horas absurdas | Prospector |
 | Faltaba indicar el cambio de número antes de enviar | Prospector |
 | La variante de restaurante era genérica | Prospector |

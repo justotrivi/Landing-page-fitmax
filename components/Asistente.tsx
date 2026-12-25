@@ -225,7 +225,7 @@ export function Asistente({ config }: { config: Config }) {
             </div>
           )}
           {conPersonas && (servicio?.personas_min || servicio?.personas_max) && (
-            <p className="rango">
+            <p className="rango-personas">
               {rango.min === rango.max
                 ? `Para ${rango.max} ${rango.max === 1 ? "persona" : "personas"}.`
                 : `De ${rango.min} a ${rango.max} personas.`}
