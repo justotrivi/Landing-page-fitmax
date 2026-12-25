@@ -1,0 +1,11 @@
+# Compila la app de Next.js; sin esto Netlify publica los archivos sueltos.
+[build]
+  # URL la pone Netlify: la usa la vista previa del enlace en WhatsApp.
+  command = "NEXT_PUBLIC_SITE_URL=${NEXT_PUBLIC_SITE_URL:-$URL} npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

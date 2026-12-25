@@ -78,4 +78,5 @@ WhatsApp guarda la vista previa en caché; pruebe el enlace antes de enviarlo. L
 En Vercel: importe el repositorio; detecta Next.js sin configuración adicional. Defina
 `NEXT_PUBLIC_SITE_URL` si usa un dominio propio. La protección de despliegues de Vercel debe estar
 desactivada para la URL que se comparta, o ni el cliente ni la vista previa podrán abrirla.
+En Netlify: `netlify.toml` ya trae la configuración; cada cambio en `main` se publica solo.
 En otro servidor: `npm ci && npm run build && npm start` (puerto con `PORT`).
