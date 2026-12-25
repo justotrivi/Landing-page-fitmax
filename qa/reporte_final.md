@@ -1,10 +1,10 @@
 # Reporte final de QA
 
 **Veredicto: APROBADO.** Pasada completa sobre la versión final, con instalación limpia en una copia del
-repositorio. Las demos se pueden mostrar; **antes de enviarlas hay que cambiar el número de WhatsApp.**
+repositorio. Las demos se pueden mostrar; el número de WhatsApp de la agencia ya está puesto.
 
-> Los 3 `configs/*.json` traen `numero_whatsapp: "573000000000"`, un número de relleno. Con él, el botón
-> no le llega a nadie que usted controle. Ponga el número real y vuelva a desplegar.
+> Los 3 `configs/*.json` apuntan al número de la agencia. Tras ese cambio se repitieron tipos, build,
+> unitarias (24/24) y navegador (250/250). Falta la prueba de envío desde un celular real.
 
 ## Pruebas ejecutadas
 
@@ -53,7 +53,7 @@ repositorio. Las demos se pueden mostrar; **antes de enviarlas hay que cambiar e
 
 ## Despliegue en producción (Vercel)
 
-1. Cambie `numero_whatsapp` en los 3 JSON y ejecute `npm run build`.
+1. Ejecute `npm run build` para confirmar que todo compila.
 2. Suba los cambios a GitHub, elija "Add New Project" en Vercel e importe el repositorio. Detecta Next.js.
 3. Defina `NEXT_PUBLIC_SITE_URL` (con `https://`) si usa dominio propio; sirve para la vista previa del
    enlace. Sin ella se usa el dominio de producción de Vercel. Vuelva a desplegar tras cambiarla.

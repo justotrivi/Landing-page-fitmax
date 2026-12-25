@@ -1,7 +1,7 @@
 # Mensajes de apertura (WhatsApp / DM)
 
 ## Antes de enviar
-- **Antes de cualquier mensaje, también las variantes:** cambie `numero_whatsapp` en el JSON y vuelva a desplegar. El 573000000000 es un relleno y lo que se envíe desde la demo no le llega a nadie. Pruebe el botón desde su celular.
+- **Antes de cualquier mensaje, también las variantes:** pruebe el botón desde su celular. Las demos de ejemplo escriben al número de la agencia. En una demo clonada, revise `numero_whatsapp`: si el mensaje dice que la solicitud le llega al dueño, debe ser el número del negocio.
 - **Recomendado:** primero clone el JSON del nicho con `nombre`, `numero_whatsapp` (el del negocio), `logo_url` (el archivo va en `public/logos/`), `color_primario`, servicios, precios y horarios del prospecto. Deje `"demo": true`, publique y abra el link. Sin ese paso el mensaje no es cierto y no se debe enviar.
 - **Variante:** envía la demo de un negocio ficticio y la presenta como un ejemplo. No necesita clonar, pero en `numero_whatsapp` ponga el número de su agencia para que la prueba llegue a alguien.
 - Reemplace todo lo que está entre [corchetes]. El detalle del negocio tiene que ser algo que usted sí vio.

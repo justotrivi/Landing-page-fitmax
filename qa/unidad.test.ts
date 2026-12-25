@@ -24,7 +24,7 @@ const nocturno = () => {
 };
 
 describe("configs", () => {
-  it.each(archivos)("%s cumple el esquema y es demo con número de relleno", (f) => {
+  it.each(archivos)("%s cumple el esquema y es demo con número válido", (f) => {
     const c = validarConfig(leer(f), f);
     expect(c.demo).toBe(true);
     expect(c.numero_whatsapp).toMatch(/^\d{10,15}$/);

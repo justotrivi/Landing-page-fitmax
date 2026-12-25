@@ -4,9 +4,8 @@ Microapp móvil (Next.js) con carta o catálogo, calendario y un botón que abre
 ya redactada. Sirve para restaurantes, hoteles boutique y clínicas estéticas. Cada cliente es un archivo
 `configs/<slug>.json`.
 
-> **ANTES DE ENVIAR UNA DEMO:** las demos traen `numero_whatsapp: "573000000000"`, que es un número de
-> relleno. Cámbielo por un número propio (o el del cliente) en cada `configs/*.json` y vuelva a desplegar.
-> Con el número de relleno, el botón no le llega a nadie que usted controle.
+> **NÚMERO DE WHATSAPP:** las demos de ejemplo apuntan al número de la agencia. Al clonar para un cliente,
+> ponga el suyo en `numero_whatsapp` cuando salga de prueba y vuelva a desplegar.
 
 ## Uso local
 
