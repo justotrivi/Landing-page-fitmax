@@ -1,0 +1,157 @@
+{
+  "nombre": "Tizón y Guayabo",
+  "nicho": "restaurante",
+  "color_primario": "#8A3B24",
+  "logo_url": "/logos/restaurante.svg",
+  "numero_whatsapp": "573000000000",
+  "demo": true,
+  "eslogan": "Cocina de brasa y leña",
+  "ciudad": "Medellín",
+  "moneda": "COP",
+  "zona_horaria": "America/Bogota",
+  "reserva": {
+    "intervalo_min": 30,
+    "anticipacion_min": 120,
+    "dias_max": 60,
+    "personas_max": 10
+  },
+  "horarios": {
+    "lunes": [],
+    "martes": [
+      {
+        "abre": "12:00",
+        "cierra": "22:00"
+      }
+    ],
+    "miercoles": [
+      {
+        "abre": "12:00",
+        "cierra": "22:00"
+      }
+    ],
+    "jueves": [
+      {
+        "abre": "12:00",
+        "cierra": "22:00"
+      }
+    ],
+    "viernes": [
+      {
+        "abre": "12:00",
+        "cierra": "23:00"
+      }
+    ],
+    "sabado": [
+      {
+        "abre": "12:00",
+        "cierra": "23:00"
+      }
+    ],
+    "domingo": [
+      {
+        "abre": "12:00",
+        "cierra": "17:00"
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "id": "mesa-barra",
+      "nombre": "Mesa para dos en la barra",
+      "descripcion": "Dos puestos frente a la parrilla. Se pide a la carta y apartar no tiene costo.",
+      "precio": 0,
+      "unidad": "reserva",
+      "categoria": "Mesas",
+      "duracion_min": 90,
+      "personas_min": 2,
+      "personas_max": 2
+    },
+    {
+      "id": "menu-brasa",
+      "nombre": "Menú de brasa en 5 tiempos",
+      "descripcion": "Recorrido de cinco platos pasados por la leña, según la cosecha de la semana.",
+      "precio": 145000,
+      "unidad": "persona",
+      "categoria": "Menús",
+      "duracion_min": 120
+    },
+    {
+      "id": "almuerzo-mercado",
+      "nombre": "Almuerzo del mercado",
+      "descripcion": "Entrada, plato fuerte y bebida del día. De martes a viernes, de 12 a 3 p. m.",
+      "precio": 48000,
+      "unidad": "persona",
+      "categoria": "Menús",
+      "duracion_min": 60,
+      "horarios": {
+        "lunes": [],
+        "martes": [
+          {
+            "abre": "12:00",
+            "cierra": "15:00"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "12:00",
+            "cierra": "15:00"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "12:00",
+            "cierra": "15:00"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "12:00",
+            "cierra": "15:00"
+          }
+        ],
+        "sabado": [],
+        "domingo": []
+      }
+    },
+    {
+      "id": "costilla-ahumada",
+      "nombre": "Costilla ahumada para dos",
+      "descripcion": "Doce horas de humo, con melado de guayaba y yuca asada. Se aparta con la reserva.",
+      "precio": 118000,
+      "unidad": "reserva",
+      "categoria": "Para compartir",
+      "duracion_min": 90,
+      "personas_min": 2,
+      "personas_max": 2
+    },
+    {
+      "id": "trucha-lena",
+      "nombre": "Trucha a la leña",
+      "descripcion": "Trucha entera con mantequilla de hierbas y ensalada de la huerta.",
+      "precio": 62000,
+      "unidad": "persona",
+      "categoria": "Platos fuertes",
+      "duracion_min": 75
+    },
+    {
+      "id": "mesa-celebracion",
+      "nombre": "Mesa de celebración (6 a 10)",
+      "descripcion": "Anticipo para apartar la mesa larga. Se abona a la cuenta.",
+      "precio": 200000,
+      "unidad": "reserva",
+      "categoria": "Mesas",
+      "duracion_min": 150,
+      "personas_min": 6,
+      "personas_max": 10
+    },
+    {
+      "id": "maridaje-fermentos",
+      "nombre": "Maridaje de fermentos",
+      "descripcion": "Cuatro bebidas fermentadas en casa para acompañar el menú.",
+      "precio": 58000,
+      "unidad": "persona",
+      "categoria": "Bebidas",
+      "duracion_min": 120
+    }
+  ]
+}

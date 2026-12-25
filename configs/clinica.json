@@ -1,0 +1,113 @@
+{
+  "nombre": "Alcanfor Estética",
+  "nicho": "clinica",
+  "color_primario": "#5E5A7A",
+  "logo_url": "/logos/clinica.svg",
+  "numero_whatsapp": "573000000000",
+  "demo": true,
+  "eslogan": "Cuidado de la piel con cita previa",
+  "ciudad": "Bogotá",
+  "moneda": "COP",
+  "zona_horaria": "America/Bogota",
+  "reserva": {
+    "intervalo_min": 30,
+    "anticipacion_min": 180,
+    "dias_max": 60,
+    "personas_max": 1
+  },
+  "horarios": {
+    "lunes": [
+      {
+        "abre": "08:00",
+        "cierra": "19:00"
+      }
+    ],
+    "martes": [
+      {
+        "abre": "08:00",
+        "cierra": "19:00"
+      }
+    ],
+    "miercoles": [
+      {
+        "abre": "08:00",
+        "cierra": "19:00"
+      }
+    ],
+    "jueves": [
+      {
+        "abre": "08:00",
+        "cierra": "19:00"
+      }
+    ],
+    "viernes": [
+      {
+        "abre": "08:00",
+        "cierra": "19:00"
+      }
+    ],
+    "sabado": [
+      {
+        "abre": "09:00",
+        "cierra": "14:00"
+      }
+    ],
+    "domingo": []
+  },
+  "servicios": [
+    {
+      "id": "valoracion-medica",
+      "nombre": "Valoración médica",
+      "descripcion": "Consulta para revisar su piel, sus antecedentes y qué procedimiento es adecuado.",
+      "precio": 90000,
+      "unidad": "sesion",
+      "categoria": "Valoración",
+      "duracion_min": 30
+    },
+    {
+      "id": "limpieza-profunda",
+      "nombre": "Limpieza facial profunda",
+      "descripcion": "Limpieza, exfoliación, extracción y mascarilla.",
+      "precio": 140000,
+      "unidad": "sesion",
+      "categoria": "Facial",
+      "duracion_min": 60
+    },
+    {
+      "id": "hidratacion-facial",
+      "nombre": "Hidratación facial",
+      "descripcion": "Limpieza suave, sérum hidratante y mascarilla.",
+      "precio": 180000,
+      "unidad": "sesion",
+      "categoria": "Facial",
+      "duracion_min": 60
+    },
+    {
+      "id": "peeling-suave",
+      "nombre": "Peeling químico suave",
+      "descripcion": "Exfoliación con ácidos de baja concentración. Requiere valoración previa.",
+      "precio": 220000,
+      "unidad": "sesion",
+      "categoria": "Facial",
+      "duracion_min": 45
+    },
+    {
+      "id": "drenaje-linfatico",
+      "nombre": "Drenaje linfático manual",
+      "descripcion": "Masaje de presión suave y ritmo lento.",
+      "precio": 130000,
+      "unidad": "sesion",
+      "categoria": "Corporal",
+      "duracion_min": 60
+    },
+    {
+      "id": "laser-axilas",
+      "nombre": "Depilación láser de axilas",
+      "descripcion": "Una sesión. El número de sesiones se define en la valoración.",
+      "precio": 110000,
+      "unidad": "sesion",
+      "categoria": "Láser",
+      "duracion_min": 30
+    }
+  ]
+}

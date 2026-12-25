@@ -1,0 +1,193 @@
+:root {
+  --display: "Bodoni Moda Variable", "Didot", serif;
+  --texto: "Schibsted Grotesk Variable", system-ui, sans-serif;
+  --marca: #222222;
+  --sobre-marca: #ffffff;
+  --marca-tinta: #222222;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-bottom: 10rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--texto);
+  font-size: 1rem;
+  line-height: 1.5;
+  background: #ffffff;
+  color: #161616;
+  overflow-wrap: break-word;
+}
+
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid var(--marca-tinta); outline-offset: 2px; }
+
+/* Neutros derivados del color de marca */
+.demo {
+  --papel: color-mix(in srgb, var(--marca) 5%, #ffffff);
+  --tinta: color-mix(in srgb, var(--marca) 28%, #0c0c0c);
+  --gris: color-mix(in srgb, var(--tinta) 82%, var(--papel));
+  --filete: color-mix(in srgb, var(--marca) 28%, #ffffff);
+  --lavado: color-mix(in srgb, var(--marca) 13%, #ffffff);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--papel);
+  color: var(--tinta);
+}
+.demo { overflow-x: clip; }
+.demo main { flex: 1; display: flex; flex-direction: column; }
+.demo main > .ancho { flex: 1; }
+.ancho { width: 100%; max-width: 34rem; margin: 0 auto; padding-inline: 1.25rem; }
+
+.cabecera { background: var(--marca); color: var(--sobre-marca); padding: 1.25rem 0 1.75rem; }
+.cabecera-fila { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem; }
+.placa { display: inline-flex; background: #ffffff; padding: 0.5rem; border-radius: 2px; min-width: 0; max-width: 70%; }
+.placa img { display: block; height: 3.25rem; width: auto; min-width: 3.25rem; max-width: 100%; object-fit: contain; }
+.sello { border: 1px solid currentColor; padding: 0.125rem 0.5rem; font-size: 0.8125rem; }
+.cabecera h1 {
+  font-family: var(--display);
+  font-size: clamp(2.5rem, 12vw, 3.75rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.eslogan { font-family: var(--display); font-size: 1.25rem; line-height: 1.3; margin-top: 0.75rem; }
+.lugar { font-size: 0.875rem; margin-top: 0.25rem; }
+
+section { padding-top: 2rem; }
+section:last-child { padding-bottom: 2rem; }
+h2 {
+  font-family: var(--display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.15;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--marca-tinta);
+  margin-bottom: 0.75rem;
+}
+h3 { font-size: 0.875rem; font-weight: 700; color: var(--marca-tinta); margin: 1.25rem 0 0.25rem; }
+.ayuda, .vacio, .leyenda { color: var(--gris); font-size: 0.875rem; }
+.ayuda { margin: 0.75rem 0; }
+.vacio { padding: 0.5rem 0; }
+
+/* Carta con puntos guía */
+.renglon {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  padding: 0.875rem 0.75rem;
+  margin: 0 -0.75rem;
+  border-bottom: 1px solid var(--filete);
+}
+.renglon input { position: absolute; top: 0; left: 0; opacity: 0; width: 1px; height: 1px; }
+.renglon:has(input:focus-visible) { outline: 3px solid var(--marca-tinta); outline-offset: -3px; }
+.renglon:has(input:checked) { background: var(--lavado); box-shadow: inset 4px 0 0 var(--marca); }
+.renglon-linea { display: flex; align-items: baseline; gap: 0.5rem; }
+.renglon-nombre { font-family: var(--display); font-size: 1.1875rem; font-weight: 600; line-height: 1.25; min-width: 0; }
+.guia { flex: 1; min-width: 1rem; border-bottom: 2px dotted color-mix(in srgb, var(--marca-tinta) 45%, var(--papel)); }
+.renglon-precio { white-space: nowrap; font-weight: 600; }
+.renglon-detalle { display: block; color: var(--gris); font-size: 0.875rem; margin-top: 0.25rem; }
+.renglon-detalle > span { display: block; }
+.renglon-unidad { font-size: 0.8125rem; color: var(--marca-tinta); margin-top: 0.125rem; }
+
+/* Calendario */
+.calendario-mes { display: flex; align-items: center; justify-content: space-between; }
+.calendario-mes span { font-weight: 700; }
+.calendario-mes span::first-letter { text-transform: uppercase; }
+.calendario-mes button { width: 2.75rem; height: 2.75rem; border: 1px solid var(--filete); border-radius: 2px; }
+.calendario-mes button:disabled { opacity: 0.35; }
+[role="grid"] { margin: 0.5rem -0.375rem 0; }
+.semana { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.cabeza span { text-align: center; font-size: 0.75rem; color: var(--gris); padding: 0.25rem 0; }
+.dia { width: 100%; height: 2.875rem; border-radius: 2px; font-weight: 700; }
+.dia[aria-disabled="true"] { cursor: default; font-weight: 400; color: color-mix(in srgb, var(--tinta) 45%, var(--papel)); }
+.dia[data-estado="cerrado"] { text-decoration: line-through; }
+.dia.rango { background: var(--lavado); border-radius: 0; }
+.dia.elegido, .dia.elegido[aria-disabled="true"] { background: var(--marca); color: var(--sobre-marca); }
+.leyenda { margin-top: 0.25rem; }
+
+.horas { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr)); gap: 0.5rem; }
+.horas button {
+  min-height: 2.875rem;
+  border: 1px solid var(--filete);
+  border-radius: 2px;
+  background: #ffffff;
+ 
+  line-height: 1.2;
+}
+.horas small { display: block; font-size: 0.6875rem; }
+.horas button[aria-pressed="true"] { background: var(--marca); border-color: var(--marca); color: var(--sobre-marca); font-weight: 700; }
+
+.contador { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
+.contador > span { flex: 1; font-weight: 700; }
+.contador button { width: 2.875rem; height: 2.875rem; border: 1px solid var(--marca-tinta); border-radius: 2px; font-size: 1.375rem; }
+.contador button:disabled { opacity: 0.35; }
+.contador output { min-width: 2.5rem; text-align: center; font-family: var(--display); font-size: 1.5rem; }
+.rango { color: var(--gris); font-size: 0.875rem; margin: -0.5rem 0 1rem; }
+.campo { display: block; }
+.campo span { display: block; font-weight: 700; margin-bottom: 0.25rem; }
+.campo input { width: 100%; min-height: 3rem; padding: 0.5rem 0.75rem; border: 1px solid var(--marca-tinta); border-radius: 2px; background: #ffffff; }
+
+/* Talón perforado */
+.talon {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  background: #ffffff;
+  padding: 0.75rem 0 calc(0.75rem + env(safe-area-inset-bottom));
+  border-top: 2px dashed var(--marca-tinta);
+}
+.talon::before, .talon::after {
+  content: "";
+  position: absolute;
+  top: -9px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--marca);
+}
+.talon::before { left: -8px; }
+.talon::after { right: -8px; }
+.aviso { font-size: 0.875rem; font-weight: 700; color: #8f1d14; margin-bottom: 0.5rem; }
+.aviso:empty { margin: 0; }
+.talon-fila { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.625rem; line-height: 1.3; }
+.talon-texto { min-width: 0; }
+.talon-fila strong, .talon-fila span { display: block; }
+.talon-fila .talon-texto strong { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.talon-fila span { font-size: 0.8125rem; color: var(--gris); }
+.talon-total { text-align: right; white-space: nowrap; }
+.enviar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 3rem;
+  border-radius: 2px;
+  background: var(--marca);
+  color: var(--sobre-marca);
+  font-weight: 700;
+  text-decoration: none;
+}
+button.enviar { background: var(--lavado); color: var(--tinta); }
+
+/* Índice */
+.indice { max-width: 34rem; margin: 0 auto; padding: 3rem 1.25rem; }
+.indice h1 { font-family: var(--display); font-size: 2.5rem; font-weight: 500; line-height: 1.05; margin-bottom: 0.5rem; }
+.indice ul { list-style: none; margin-top: 2rem; border-top: 2px solid currentColor; }
+.indice li a { display: flex; align-items: center; gap: 0.875rem; min-height: 4rem; border-bottom: 1px solid #d8d8d8; color: inherit; text-decoration: none; }
+.indice-color { width: 1rem; height: 2.5rem; flex: none; }
+.indice-nombre { flex: 1; font-family: var(--display); font-size: 1.25rem; }
+.indice-nicho { font-size: 0.875rem; color: #555555; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}

@@ -1,0 +1,394 @@
+{
+  "nombre": "Posada Siete Lluvias",
+  "nicho": "hotel",
+  "color_primario": "#2F4A3C",
+  "logo_url": "/logos/hotel.svg",
+  "numero_whatsapp": "573000000000",
+  "demo": true,
+  "eslogan": "Posada entre cafetales",
+  "ciudad": "Salento, Quindío",
+  "moneda": "COP",
+  "zona_horaria": "America/Bogota",
+  "reserva": {
+    "intervalo_min": 60,
+    "anticipacion_min": 720,
+    "dias_max": 180,
+    "personas_max": 6
+  },
+  "horarios": {
+    "lunes": [
+      {
+        "abre": "07:00",
+        "cierra": "21:00"
+      }
+    ],
+    "martes": [
+      {
+        "abre": "07:00",
+        "cierra": "21:00"
+      }
+    ],
+    "miercoles": [
+      {
+        "abre": "07:00",
+        "cierra": "21:00"
+      }
+    ],
+    "jueves": [
+      {
+        "abre": "07:00",
+        "cierra": "21:00"
+      }
+    ],
+    "viernes": [
+      {
+        "abre": "07:00",
+        "cierra": "21:00"
+      }
+    ],
+    "sabado": [
+      {
+        "abre": "07:00",
+        "cierra": "21:00"
+      }
+    ],
+    "domingo": [
+      {
+        "abre": "07:00",
+        "cierra": "21:00"
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "id": "habitacion-guadua",
+      "nombre": "Habitación Guadua",
+      "descripcion": "Doble con cama queen y baño privado. Entrada desde las 3 p. m., salida hasta el mediodía.",
+      "precio": 320000,
+      "unidad": "noche",
+      "categoria": "Habitaciones",
+      "horarios": {
+        "lunes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "martes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "sabado": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "domingo": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ]
+      },
+      "personas_min": 1,
+      "personas_max": 2
+    },
+    {
+      "id": "suite-niebla",
+      "nombre": "Suite Niebla",
+      "descripcion": "Cama king y balcón hacia la montaña. Entrada desde las 3 p. m., salida hasta el mediodía.",
+      "precio": 460000,
+      "unidad": "noche",
+      "categoria": "Habitaciones",
+      "horarios": {
+        "lunes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "martes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "sabado": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "domingo": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ]
+      },
+      "personas_min": 1,
+      "personas_max": 2
+    },
+    {
+      "id": "cabana-cafetal",
+      "nombre": "Cabaña del Cafetal",
+      "descripcion": "Cabaña independiente entre el cultivo, con terraza, para hasta 4 personas. Entrada desde las 3 p. m.",
+      "precio": 540000,
+      "unidad": "noche",
+      "categoria": "Habitaciones",
+      "horarios": {
+        "lunes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "martes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "sabado": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ],
+        "domingo": [
+          {
+            "abre": "15:00",
+            "cierra": "21:00"
+          }
+        ]
+      },
+      "personas_min": 1,
+      "personas_max": 4
+    },
+    {
+      "id": "desayuno-finca",
+      "nombre": "Desayuno de finca",
+      "descripcion": "Arepa, huevos al gusto, fruta y café de la región.",
+      "precio": 38000,
+      "unidad": "persona",
+      "categoria": "Experiencias",
+      "duracion_min": 60,
+      "horarios": {
+        "lunes": [
+          {
+            "abre": "07:00",
+            "cierra": "11:00"
+          }
+        ],
+        "martes": [
+          {
+            "abre": "07:00",
+            "cierra": "11:00"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "07:00",
+            "cierra": "11:00"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "07:00",
+            "cierra": "11:00"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "07:00",
+            "cierra": "11:00"
+          }
+        ],
+        "sabado": [
+          {
+            "abre": "07:00",
+            "cierra": "11:00"
+          }
+        ],
+        "domingo": [
+          {
+            "abre": "07:00",
+            "cierra": "11:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cata-cafe",
+      "nombre": "Cata de café",
+      "descripcion": "Tres preparaciones y explicación del tueste, en el corredor de la casa.",
+      "precio": 65000,
+      "unidad": "persona",
+      "categoria": "Experiencias",
+      "duracion_min": 90,
+      "horarios": {
+        "lunes": [
+          {
+            "abre": "10:00",
+            "cierra": "18:00"
+          }
+        ],
+        "martes": [
+          {
+            "abre": "10:00",
+            "cierra": "18:00"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "10:00",
+            "cierra": "18:00"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "10:00",
+            "cierra": "18:00"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "10:00",
+            "cierra": "18:00"
+          }
+        ],
+        "sabado": [
+          {
+            "abre": "10:00",
+            "cierra": "18:00"
+          }
+        ],
+        "domingo": [
+          {
+            "abre": "10:00",
+            "cierra": "18:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "caminata-cocora",
+      "nombre": "Caminata en Cocora con guía",
+      "descripcion": "Recorrido por el valle de la palma de cera. El transporte se coordina por chat.",
+      "precio": 95000,
+      "unidad": "persona",
+      "categoria": "Experiencias",
+      "duracion_min": 300,
+      "horarios": {
+        "lunes": [
+          {
+            "abre": "07:00",
+            "cierra": "14:00"
+          }
+        ],
+        "martes": [
+          {
+            "abre": "07:00",
+            "cierra": "14:00"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "07:00",
+            "cierra": "14:00"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "07:00",
+            "cierra": "14:00"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "07:00",
+            "cierra": "14:00"
+          }
+        ],
+        "sabado": [
+          {
+            "abre": "07:00",
+            "cierra": "14:00"
+          }
+        ],
+        "domingo": [
+          {
+            "abre": "07:00",
+            "cierra": "14:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "traslado-armenia",
+      "nombre": "Traslado desde Armenia",
+      "descripcion": "Recogida en el aeropuerto o la terminal. Valor por trayecto.",
+      "precio": 130000,
+      "unidad": "trayecto",
+      "categoria": "Traslados",
+      "duracion_min": 60
+    }
+  ]
+}
