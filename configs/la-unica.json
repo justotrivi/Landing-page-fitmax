@@ -1,0 +1,182 @@
+{
+  "nombre": "La Única Cartagena",
+  "nicho": "restaurante",
+  "color_primario": "#000000",
+  "logo_url": "/logos/la-unica.png",
+  "numero_whatsapp": "573229575722",
+  "eslogan": "Mar y tierra · Asador mexicano",
+  "ciudad": "Cartagena",
+  "direccion": "Cra. 8 #38-47, San Diego",
+  "demo": true,
+  "reserva": {
+    "personas_max": 20
+  },
+  "horarios": {
+    "lunes": [
+      {
+        "abre": "12:30",
+        "cierra": "15:30"
+      },
+      {
+        "abre": "18:30",
+        "cierra": "23:00"
+      }
+    ],
+    "martes": [
+      {
+        "abre": "12:30",
+        "cierra": "15:30"
+      },
+      {
+        "abre": "18:30",
+        "cierra": "23:00"
+      }
+    ],
+    "miercoles": [
+      {
+        "abre": "12:30",
+        "cierra": "15:30"
+      },
+      {
+        "abre": "18:30",
+        "cierra": "23:00"
+      }
+    ],
+    "jueves": [
+      {
+        "abre": "12:30",
+        "cierra": "15:30"
+      },
+      {
+        "abre": "18:30",
+        "cierra": "23:00"
+      }
+    ],
+    "viernes": [
+      {
+        "abre": "12:30",
+        "cierra": "16:00"
+      },
+      {
+        "abre": "18:30",
+        "cierra": "00:00"
+      }
+    ],
+    "sabado": [
+      {
+        "abre": "12:30",
+        "cierra": "16:00"
+      },
+      {
+        "abre": "18:30",
+        "cierra": "00:00"
+      }
+    ],
+    "domingo": [
+      {
+        "abre": "12:30",
+        "cierra": "15:30"
+      },
+      {
+        "abre": "18:30",
+        "cierra": "21:00"
+      }
+    ]
+  },
+  "servicios": [
+    {
+      "id": "mesa-carta",
+      "nombre": "Mesa a la carta",
+      "descripcion": "Se aparta la mesa y se pide allá, de la carta completa.",
+      "categoria": "Mesas",
+      "precio": 0,
+      "unidad": "reserva",
+      "personas_min": 1,
+      "personas_max": 8
+    },
+    {
+      "id": "grupo-celebracion",
+      "nombre": "Grupo o celebración",
+      "descripcion": "Para 9 personas o más. El restaurante arma la propuesta por chat.",
+      "categoria": "Mesas",
+      "precio": null,
+      "unidad": "reserva",
+      "personas_min": 9,
+      "personas_max": 20
+    },
+    {
+      "id": "menu-corporativo",
+      "nombre": "Menú corporativo",
+      "descripcion": "Entrada, plato fuerte y postre. Almuerzo de 12:30 a 3:30 p. m. Sin impuesto al consumo.",
+      "categoria": "Almuerzo",
+      "precio": 120000,
+      "unidad": "persona",
+      "personas_min": 1,
+      "personas_max": 8,
+      "horarios": {
+        "lunes": [
+          {
+            "abre": "12:30",
+            "cierra": "15:30"
+          }
+        ],
+        "martes": [
+          {
+            "abre": "12:30",
+            "cierra": "15:30"
+          }
+        ],
+        "miercoles": [
+          {
+            "abre": "12:30",
+            "cierra": "15:30"
+          }
+        ],
+        "jueves": [
+          {
+            "abre": "12:30",
+            "cierra": "15:30"
+          }
+        ],
+        "viernes": [
+          {
+            "abre": "12:30",
+            "cierra": "15:30"
+          }
+        ],
+        "sabado": [],
+        "domingo": []
+      }
+    },
+    {
+      "id": "cana-lomo",
+      "nombre": "Caña de lomo",
+      "descripcion": "500 g para dos, con mantequilla de hongos de temporada. Se flamea con tequila en la mesa. Sin impuesto al consumo.",
+      "categoria": "Mesa con plato apartado",
+      "precio": 138000,
+      "unidad": "reserva",
+      "personas_min": 2,
+      "personas_max": 8
+    },
+    {
+      "id": "barbacoa-nortena",
+      "nombre": "Barbacoa norteña",
+      "descripcion": "Short rib de res cocinado por 12 horas y flameado con mezcal. Sin impuesto al consumo.",
+      "categoria": "Mesa con plato apartado",
+      "precio": 140000,
+      "unidad": "reserva",
+      "personas_min": 1,
+      "personas_max": 8
+    },
+    {
+      "id": "tomahawk",
+      "nombre": "Tomahawk",
+      "descripcion": "Certified Angus Beef, con papas trufadas o papa criolla al ajillo. Sin impuesto al consumo.",
+      "categoria": "Mesa con plato apartado",
+      "precio": 534600,
+      "unidad": "reserva",
+      "personas_min": 1,
+      "personas_max": 8
+    }
+  ]
+}
